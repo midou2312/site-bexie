@@ -1,0 +1,135 @@
+# Administration du site Bexie Consulting (Decap CMS)
+backend:
+  name: github
+  repo: midou2312/site-bexie
+  branch: main
+  commit_messages:
+    update: "Mise à jour : {{collection}}"
+
+locale: fr
+site_url: /
+display_url: /
+logo_url: /images/logo-admin.svg
+
+media_folder: images
+public_folder: /images
+
+collections:
+  - name: contenu
+    label: Contenu du site
+    editor: { preview: false }
+    files:
+      - name: site
+        label: Toutes les sections du site
+        file: content/site.json
+        format: json
+        fields:
+          - label: Accueil
+            name: accueil
+            widget: object
+            collapsed: true
+            fields:
+              - { label: Titre principal, name: titre, widget: string }
+              - { label: Texte d'introduction, name: intro, widget: text }
+              - label: Chiffres clés
+                name: chiffres
+                widget: list
+                summary: "{{fields.valeur}} · {{fields.libelle}}"
+                fields:
+                  - { label: Valeur, name: valeur, widget: string }
+                  - { label: Libellé, name: libelle, widget: string }
+
+          - label: Le cabinet
+            name: cabinet
+            widget: object
+            collapsed: true
+            fields:
+              - { label: Titre, name: titre, widget: string }
+              - { label: Introduction, name: intro, widget: text }
+              - { label: Paragraphes, name: paragraphes, widget: list, field: { label: Paragraphe, name: p, widget: text } }
+              - { label: Spécialités des experts, name: experts, widget: list, field: { label: Spécialité, name: e, widget: string } }
+              - label: Fiche technique
+                name: fiche
+                widget: list
+                summary: "{{fields.libelle}}"
+                fields:
+                  - { label: Libellé, name: libelle, widget: string }
+                  - { label: Valeur, name: valeur, widget: text }
+
+          - label: Domaines d'intervention
+            name: domaines
+            widget: object
+            collapsed: true
+            fields:
+              - { label: Introduction, name: intro, widget: text }
+              - { label: Études, name: etudes, widget: list, field: { label: Prestation, name: s, widget: string } }
+              - { label: Formation et accompagnement, name: formation, widget: list, field: { label: Prestation, name: s, widget: string } }
+
+          - label: Références
+            name: references
+            widget: object
+            collapsed: true
+            fields:
+              - { label: Introduction, name: intro, widget: text }
+              - label: Projets
+                name: liste
+                widget: list
+                summary: "{{fields.wilaya}} · {{fields.description}}"
+                fields:
+                  - { label: Wilaya, name: wilaya, widget: string }
+                  - { label: Année, name: annee, widget: string, required: false }
+                  - label: Secteur
+                    name: secteur
+                    widget: select
+                    options:
+                      - { label: Agriculture et agroalimentaire, value: agro }
+                      - { label: Industrie, value: ind }
+                      - { label: Environnement et énergie, value: env }
+                      - { label: Organisation et services, value: org }
+                  - { label: Description, name: description, widget: text }
+
+          - label: Le gérant
+            name: gerant
+            widget: object
+            collapsed: true
+            fields:
+              - { label: Nom, name: nom, widget: string }
+              - { label: Fonction, name: fonction, widget: string }
+              - { label: Photo, name: photo, widget: image }
+              - { label: Résumé, name: resume, widget: text }
+              - { label: Qualifications, name: qualifications, widget: list, field: { label: Qualification, name: q, widget: string } }
+              - { label: Membre de, name: associations, widget: list, field: { label: Association, name: a, widget: string } }
+              - label: Parcours
+                name: parcours
+                widget: list
+                summary: "{{fields.dates}} · {{fields.titre}}"
+                fields: &etapes
+                  - { label: Dates, name: dates, widget: string }
+                  - { label: Titre, name: titre, widget: string }
+                  - { label: Détail, name: detail, widget: string, required: false }
+              - { label: Diplômes, name: diplomes, widget: list, summary: "{{fields.dates}} · {{fields.titre}}", fields: *etapes }
+
+          - label: Contact
+            name: contact
+            widget: object
+            collapsed: true
+            fields:
+              - { label: Titre, name: titre, widget: string }
+              - { label: Introduction, name: intro, widget: text }
+              - label: Adresses
+                name: adresses
+                widget: list
+                summary: "{{fields.titre}}"
+                fields:
+                  - { label: Titre, name: titre, widget: string }
+                  - { label: Adresse et téléphone, name: texte, widget: text }
+              - { label: Mobile, name: mobile, widget: string }
+              - { label: E-mail affiché, name: email, widget: string }
+              - { label: Choix « Objet de la demande », name: objets, widget: list, field: { label: Objet, name: o, widget: string } }
+
+          - label: Pied de page
+            name: pied
+            widget: object
+            collapsed: true
+            fields:
+              - { label: Mentions légales, name: mentions, widget: string }

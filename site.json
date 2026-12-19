@@ -1,0 +1,147 @@
+{
+  "accueil": {
+    "titre": "Bureau d'expertise et d'innovation pour les entreprises",
+    "intro": "Nous accompagnons vos projets de création ou d'extension d'entreprise : études de faisabilité, business plans, dossiers de financement, organisation, formation et accompagnement.",
+    "chiffres": [
+      { "valeur": "2013", "libelle": "Création de l'EURL" },
+      { "valeur": "24", "libelle": "Types de prestations" },
+      { "valeur": "9", "libelle": "Wilayas d'intervention" },
+      { "valeur": "ANDPME", "libelle": "Bureau inscrit" }
+    ]
+  },
+  "cabinet": {
+    "titre": "Un cabinet d'experts au service de vos investissements",
+    "intro": "L'EURL Bexie Consulting accompagne les entreprises dans leurs projets de création et d'extension, par des études, des actions de formation et des interventions ciblées.",
+    "paragraphes": [
+      "Le bureau est inscrit auprès de l'Agence nationale de développement de la PME (ANDPME) et membre de l'Association fédérative des experts et consultants de la coopération technique internationale (France). Fort d'un réseau important et diversifié d'experts, doté de la logistique nécessaire et d'une ressource humaine qualifiée, il réunit les conditions pour mener à bien les missions qui lui sont confiées.",
+      "Notre équipe engage ses compétences, son savoir-faire et son professionnalisme dans la prise en charge des travaux et assure la qualité dans les délais convenus."
+    ],
+    "experts": [
+      "Management et stratégie",
+      "Marketing et études de marché",
+      "Fiscalité",
+      "Finance et comptabilité",
+      "Économie rurale et agroalimentaire",
+      "Sociologie du travail",
+      "Sécurité industrielle",
+      "Normes de qualité"
+    ],
+    "fiche": [
+      { "libelle": "Raison sociale", "valeur": "EURL Bureau d'expertise et d'innovation pour les entreprises (Bexie Consulting)" },
+      { "libelle": "Statut", "valeur": "EURL" },
+      { "libelle": "Registre de commerce", "valeur": "N° 27/00-0783350 B13 du 10/09/2013" },
+      { "libelle": "Siège social", "valeur": "Mostaganem" },
+      { "libelle": "Annexe", "valeur": "Chaïg, Koléa (Tipaza)" },
+      { "libelle": "Logistique", "valeur": "6 ordinateurs (3 fixes, 3 portables), imprimantes et photocopieur A3, vidéoprojecteur et matériel didactique pour les formations" }
+    ]
+  },
+  "domaines": {
+    "intro": "Des études pour décider et financer, de la formation et de l'accompagnement pour réussir la mise en œuvre.",
+    "etudes": [
+      "Études de financement bancaire par leasing (BDL, Société Générale, Société nationale de leasing…)",
+      "Études de financement d'investissements (crédits d'investissement)",
+      "Business plans, études technico-économiques, de faisabilité et d'opportunité (création et extension)",
+      "Évaluation d'entreprises (activité et actifs)",
+      "Évaluation des préjudices économiques pour perte d'exploitation",
+      "Diagnostic d'entreprise",
+      "Manuels des tâches et des procédures",
+      "Organigrammes d'entreprise",
+      "Plans de mise à niveau",
+      "Conception de plans de formation",
+      "Outils de pilotage (tableaux de bord)",
+      "Plans de communication"
+    ],
+    "formation": [
+      "Formations courtes : interventions ciblées, séminaires, formations sur site",
+      "Animation de sessions de formation et de perfectionnement",
+      "Management de l'innovation (produits et procédés) et pilotage du changement",
+      "Évaluation financière, rentabilité, gestion prévisionnelle",
+      "Assistance fiscale et sociale",
+      "Assistance et études en énergies renouvelables",
+      "Études de marché et sondages",
+      "Études et assistance dans le domaine agricole",
+      "Audit qualité et accompagnement à la certification",
+      "Audit de la gestion des ressources humaines",
+      "Conseil, études et assistance à l'investissement",
+      "Organisation de manifestations culturelles, économiques et scientifiques"
+    ]
+  },
+  "references": {
+    "intro": "Une sélection d'études et d'accompagnements réalisés à travers l'Algérie.",
+    "liste": [
+      { "wilaya": "Adrar", "annee": "2018", "secteur": "agro", "description": "Joint-venture algéro-américaine (ATAS) : complexe intégré agriculture, élevage et production laitière" },
+      { "wilaya": "Bouira", "annee": "2017", "secteur": "env", "description": "Entreprise de collecte et de traitement des déchets d'activités de soins (DAS)" },
+      { "wilaya": "Tébessa", "annee": "2019", "secteur": "env", "description": "Lancement d'un projet de forêt récréative" },
+      { "wilaya": "Alger", "annee": "2016–2017", "secteur": "org", "description": "Mise à niveau et organisation de l'EPIC de gestion des abattoirs et poissonnerie d'Alger (EGESAP)" },
+      { "wilaya": "Tizi Ouzou", "annee": "2016", "secteur": "agro", "description": "Lancement d'une entreprise agroalimentaire de pâtes alimentaires" },
+      { "wilaya": "Mostaganem", "annee": "2018", "secteur": "agro", "description": "Centre de conditionnement de fruits et légumes : étude technico-économique" },
+      { "wilaya": "Mostaganem", "annee": "", "secteur": "ind", "description": "Production de gobelets et boîtes en carton : étude technico-économique" },
+      { "wilaya": "Laghouat", "annee": "2015", "secteur": "agro", "description": "Étude de lancement d'une ferme agricole" },
+      { "wilaya": "Tizi Ouzou", "annee": "2015", "secteur": "agro", "description": "Production de lait et dérivés : business plan" },
+      { "wilaya": "Mascara", "annee": "", "secteur": "ind", "description": "Joint-venture algéro-espagnole de production de batteries : business plan" },
+      { "wilaya": "Mascara", "annee": "", "secteur": "ind", "description": "Pièces détachées mécaniques, disques et plaquettes de frein : business plan" },
+      { "wilaya": "Alger", "annee": "", "secteur": "org", "description": "Création d'une société de production audiovisuelle : étude de faisabilité" },
+      { "wilaya": "Médéa", "annee": "", "secteur": "ind", "description": "Raffinage de sel industriel pour adoucisseurs : étude de faisabilité" },
+      { "wilaya": "Laghouat", "annee": "", "secteur": "env", "description": "Centrale photovoltaïque : business plan" },
+      { "wilaya": "Tizi Ouzou", "annee": "", "secteur": "agro", "description": "Produits alimentaires, couscous et légumes secs : business plan" },
+      { "wilaya": "Algérie", "annee": "", "secteur": "ind", "description": "Start-up proposant une solution industrielle innovante : business plan" }
+    ]
+  },
+  "gerant": {
+    "nom": "Cheikh A. Karim",
+    "fonction": "Manager général : études économiques et de développement, accompagnement des entreprises, formation",
+    "photo": "images/gerant.jpg",
+    "resume": "Ingénieur d'État en agronomie, titulaire d'un magister en management de l'innovation, plus de 25 ans de conseil aux entreprises et à l'investissement.",
+    "qualifications": [
+      "Études technico-économiques",
+      "Études de faisabilité",
+      "Développement de filières",
+      "Organisation des entreprises",
+      "Comptabilité des coûts (prix de revient)",
+      "Mise à niveau des entreprises"
+    ],
+    "associations": [
+      "AFECTI (France)",
+      "APROMEC",
+      "Réseau Maghreb Technologie",
+      "IPMA Algérie, membre fondateur",
+      "Formateur agréé OIT (SIYB / GERME)"
+    ],
+    "parcours": [
+      { "dates": "Depuis 2015", "titre": "Expert, Bexie Consulting", "detail": "Études de faisabilité, business plans, restructurations" },
+      { "dates": "Depuis 2019", "titre": "Enseignant, École supérieure d'agronomie de Mostaganem", "detail": "Gestion des entreprises et analyse des projets d'investissement" },
+      { "dates": "2015–2017 · 2021", "titre": "Enseignant, INSIM Hydra et ISG Dely Brahim (Alger)", "detail": "Management stratégique, entrepreneuriat, coaching" },
+      { "dates": "2012–2013", "titre": "Directeur de l'incubateur, ANPT (ministère des TIC)", "detail": "Accompagnement de jeunes entreprises et start-up, coopération algéro-américaine" },
+      { "dates": "1996–2011", "titre": "Consultant, CACEG Consulting (Mostaganem)", "detail": "Diagnostic, mise à niveau des PME, plans de redressement" },
+      { "dates": "1996–2011", "titre": "Chef de service, Agence foncière de Mostaganem", "detail": "Management de projets d'urbanisme et de zones d'activités" }
+    ],
+    "diplomes": [
+      { "dates": "En cours", "titre": "Doctorat d'État en management", "detail": "Université Blida II" },
+      { "dates": "2010", "titre": "Magister en sciences de gestion", "detail": "Management et technologies de l'innovation, École polytechnique d'Oran" },
+      { "dates": "2006", "titre": "DESS en gestion", "detail": "École de formation en sciences commerciales, Mostaganem" },
+      { "dates": "1994", "titre": "Ingénieur d'État en agronomie", "detail": "Économie rurale et gestion, INFSA (ex ITA)" }
+    ]
+  },
+  "contact": {
+    "titre": "Parlons de votre projet",
+    "intro": "Décrivez votre besoin en quelques lignes : votre message nous parvient directement par e-mail et nous vous répondons rapidement.",
+    "adresses": [
+      { "titre": "Siège social, Mostaganem", "texte": "Cité la Crique, 27/70 logements, Salamandre, Mostaganem 27000\nAdresse postale : BP 582 RP 27000 Mostaganem\nTél/fax : 045 35 78 34" },
+      { "titre": "Annexe, Tipaza", "texte": "Résidence Jumeirah, bloc A4 n° 102, Chaïg, Koléa, Tipaza\nTél/fax : 044 89 58 03" }
+    ],
+    "mobile": "0559 33 27 74",
+    "email": "bexieconsulting@gmail.com",
+    "objets": [
+      "Étude de faisabilité / technico-économique",
+      "Business plan",
+      "Dossier de financement (crédit, leasing)",
+      "Évaluation ou diagnostic d'entreprise",
+      "Organisation et mise à niveau",
+      "Formation",
+      "Autre demande"
+    ]
+  },
+  "pied": {
+    "mentions": "RC 27/00-0783350 B13 · NIF 001327078335020 · NIS 001327019005843"
+  }
+}
