@@ -3,10 +3,418 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="robots" content="noindex">
-<title>Administration · Bexie Consulting</title>
+<title>Bexie Consulting</title>
+<meta name="claude:search" content="Site vitrine d'un bureau d'études et de conseil aux entreprises : présentation du cabinet, domaines d'intervention, références de projets, profil du gérant et formulaire de contact. Bandeau bleu nuit avec une illustration de dossier d'étude et de graphique, sections claires, accents corail et turquoise. Site d'entreprise, page de cabinet de conseil.">
+<meta name="description" content="EURL Bexie Consulting, bureau d'expertise et d'innovation pour les entreprises : études de faisabilité, business plans, financement, formation et accompagnement. Mostaganem et Tipaza.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@700;800&family=Red+Hat+Text:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--navy:#0b1433;--blue:#3b4fd8;--teal:#4fc1c6;--sun:#f7e463;--coral:#e8452c;
+--bg:light-dark(#ffffff,#0d1738);--alt:light-dark(#f1f3fb,#111d45);--card:light-dark(#ffffff,#16234f);
+--ink:light-dark(#0b1433,#eef1fb);--soft:light-dark(#46506e,#b7c0dc);--line:light-dark(#dde2f0,#26346a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 "Red Hat Text",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Red Hat Display",system-ui,sans-serif;line-height:1.08;margin:0 0 .5em}
+h1{font-size:clamp(34px,5vw,54px);font-weight:800}
+h2{font-size:clamp(30px,3.6vw,44px);font-weight:800}
+h3{font-size:20px;font-weight:700}
+p{margin:0 0 1em}
+a{color:inherit}
+img{max-width:100%;display:block}
+.band{padding-block:clamp(48px,7vw,96px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.lead{font-size:clamp(17px,1.6vw,19px);color:var(--soft);max-width:62ch}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 22px;border-radius:999px;font:600 16px "Red Hat Text",sans-serif;text-decoration:none;border:2px solid transparent;cursor:pointer}
+.btn.main{background:var(--coral);color:#fff}
+.btn.main:hover{background:#c9361f}
+.btn.ghost{border-color:currentColor}
+:focus-visible{outline:3px solid var(--teal);outline-offset:3px}
+
+/* En-tête */
+header{position:sticky;top:0;z-index:20;background:var(--navy);color:#fff;padding-inline:max(5vw,16px)}
+header .wrap{display:flex;align-items:center;gap:20px;min-height:68px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;font:800 19px "Red Hat Display",sans-serif;white-space:nowrap}
+.logo b{display:grid;place-items:center;width:40px;height:40px;border-radius:50%;border:2px solid #fff;font-size:15px;font-style:italic}
+nav{display:flex;gap:4px;margin-left:auto;flex-wrap:wrap}
+nav a{padding:10px 12px;border-radius:8px;text-decoration:none;color:#d6dcf3;font-weight:500}
+nav a:hover{color:#fff;background:#1a2654}
+header .btn{min-height:42px;padding:0 18px}
+#menu{display:none;margin-left:auto;background:none;border:2px solid #fff;color:#fff;border-radius:8px;width:46px;height:44px;font-size:20px;cursor:pointer}
+@media(max-width:900px){
+ #menu{display:block}
+ nav{display:none;position:absolute;left:0;right:0;top:68px;background:var(--navy);flex-direction:column;padding:8px max(5vw,16px) 16px;border-top:1px solid #1f2b5c}
+ nav.open{display:flex}
+ nav a{padding:14px 8px}
+ header .btn{display:none}
+}
+
+/* Bandeau d'accueil */
+.hero{background:var(--navy);color:#fff}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center}
+.hero .lead{color:#c3cbe8}
+.hero .acts{display:flex;gap:12px;flex-wrap:wrap;margin:28px 0 36px}
+.facts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1px;background:#26346a;border-radius:14px;overflow:hidden}
+.facts div{background:#0f1a40;padding:14px 16px}
+.facts strong{display:block;font:800 24px "Red Hat Display",sans-serif;color:var(--sun)}
+.facts span{font-size:14px;color:#c3cbe8}
+.hero svg{width:100%;height:auto}
+@media(max-width:860px){.hero .wrap{grid-template-columns:minmax(0,1fr)}.hero svg{max-width:520px;margin:0 auto}.facts{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+/* Cabinet */
+.two{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(28px,5vw,72px)}
+@media(max-width:860px){.two{grid-template-columns:minmax(0,1fr)}}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin:0;padding:0;list-style:none}
+.chips li{padding:9px 16px;border-radius:999px;background:var(--alt);border:1px solid var(--line);font-weight:500}
+.panel{background:var(--alt);border-radius:20px;padding:clamp(22px,3vw,34px)}
+.panel h3{margin-bottom:14px}
+.kv{display:grid;grid-template-columns:auto minmax(0,1fr);gap:8px 18px;margin:0}
+.kv dt{color:var(--soft)}
+.kv dd{margin:0;font-weight:600}
+
+/* Domaines */
+#domaines{background:var(--alt)}
+.cols{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;margin-top:36px}
+@media(max-width:860px){.cols{grid-template-columns:minmax(0,1fr)}}
+.svc{background:var(--card);border-radius:20px;padding:clamp(22px,3vw,34px);border:1px solid var(--line)}
+.svc .hd{display:flex;align-items:center;gap:14px;margin-bottom:18px}
+.svc .ic{flex:none;width:52px;height:52px;border-radius:14px;display:grid;place-items:center}
+.svc h3{margin:0;font-size:24px}
+.svc ul{margin:0;padding:0;list-style:none}
+.svc li{padding:11px 0 11px 30px;border-top:1px solid var(--line);position:relative}
+.svc li::before{content:"";position:absolute;left:4px;top:19px;width:10px;height:10px;border-radius:3px;background:var(--dot)}
+
+/* Références */
+.refhead{display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap}
+.big{display:flex;gap:clamp(20px,4vw,48px);flex-wrap:wrap}
+.big div strong{display:block;font:800 clamp(40px,5vw,60px)/1 "Red Hat Display",sans-serif;color:var(--coral)}
+.big div span{color:var(--soft)}
+.filters{display:flex;gap:8px;flex-wrap:wrap;margin:32px 0 20px}
+.filters button{min-height:44px;padding:0 18px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--ink);font:500 15px "Red Hat Text",sans-serif;cursor:pointer}
+.filters button[aria-pressed=true]{background:var(--navy);color:#fff;border-color:var(--navy)}
+:root[data-theme=dark] .filters button[aria-pressed=true]{background:var(--teal);color:var(--navy);border-color:var(--teal)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .filters button[aria-pressed=true]{background:var(--teal);color:var(--navy);border-color:var(--teal)}}
+.refs{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,290px),1fr));gap:16px}
+.ref{border-radius:16px;padding:20px;background:var(--card);border:1px solid var(--line);display:flex;flex-direction:column;gap:10px}
+.ref .top{display:flex;justify-content:space-between;gap:10px;font-size:14px;color:var(--soft)}
+.ref .place{font-weight:700;color:var(--ink)}
+.ref p{margin:0;font-weight:500}
+.tag{align-self:flex-start;font-size:13px;font-weight:600;padding:3px 10px;border-radius:999px;color:#0b1433}
+.bars{margin-top:40px;display:grid;gap:10px;max-width:760px}
+.bar{display:grid;grid-template-columns:minmax(0,13em) minmax(0,1fr) 2.5em;gap:12px;align-items:center;font-size:15px}
+.bar i{display:block;height:14px;border-radius:7px}
+@media(max-width:560px){.bar{grid-template-columns:minmax(0,1fr) 2em}.bar i{grid-column:1/-1;grid-row:2}}
+
+/* Gérant */
+#gerant{background:var(--navy);color:#fff}
+#gerant .lead{color:#c3cbe8}
+.who{display:flex;gap:22px;align-items:center;margin-bottom:28px}
+.who img{width:120px;height:138px;object-fit:cover;border-radius:16px;border:3px solid var(--teal)}
+.who p{margin:0;color:#c3cbe8}
+.tl{list-style:none;margin:0;padding:0;border-left:2px solid #2c3b78}
+.tl li{position:relative;padding:0 0 22px 24px}
+.tl li::before{content:"";position:absolute;left:-7px;top:6px;width:12px;height:12px;border-radius:50%;background:var(--sun)}
+.tl b{display:block;color:var(--sun);font-size:14px}
+.tl span{color:#c3cbe8;font-size:15px}
+#gerant h3{color:#fff;margin-top:8px}
+#gerant .chips li{background:#16234f;border-color:#2c3b78;color:#e7ebfa}
+
+/* Contact */
+.contact{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:clamp(28px,5vw,64px)}
+@media(max-width:900px){.contact{grid-template-columns:minmax(0,1fr)}}
+form{background:var(--alt);border-radius:22px;padding:clamp(20px,3vw,36px);display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+@media(max-width:560px){form{grid-template-columns:minmax(0,1fr)}}
+.f{display:flex;flex-direction:column;gap:6px}
+.f.full{grid-column:1/-1}
+label{font-weight:600;font-size:15px}
+input,select,textarea{font:16px "Red Hat Text",sans-serif;color:var(--ink);background:var(--card);border:1.5px solid var(--line);border-radius:12px;padding:12px 14px;min-height:48px;width:100%}
+textarea{min-height:150px;resize:vertical}
+input:focus,select:focus,textarea:focus{border-color:var(--blue);outline:none;box-shadow:0 0 0 3px #3b4fd833}
+.hp{position:absolute;left:-9999px}
+#status{grid-column:1/-1;margin:0;font-weight:600;min-height:1.6em}
+#status.ok{color:#14866d}#status.err{color:var(--coral)}
+.addr{display:grid;gap:18px}
+.addr div{border-top:1px solid var(--line);padding-top:16px}
+.addr h3{font-size:17px;margin-bottom:4px}
+.addr p{margin:0;color:var(--soft)}
+.addr a{font-weight:600;color:var(--ink)}
+
+footer{background:var(--navy);color:#c3cbe8;font-size:14px}
+footer .wrap{display:flex;justify-content:space-between;gap:16px 32px;flex-wrap:wrap}
+footer b{color:#fff}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
 </head>
 <body>
-<script src="https://unpkg.com/decap-cms@3.19.0/dist/decap-cms.js"></script>
+
+<header>
+ <div class="wrap">
+  <a class="logo" href="#accueil"><b>BC</b>Bexie Consulting</a>
+  <button id="menu" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="nav">☰</button>
+  <nav id="nav">
+   <a href="#cabinet">Le cabinet</a>
+   <a href="#domaines">Domaines</a>
+   <a href="#references">Références</a>
+   <a href="#gerant">Le gérant</a>
+   <a href="#contact">Contact</a>
+  </nav>
+  <a class="btn main" href="#contact">Nous écrire</a>
+ </div>
+</header>
+
+<section class="hero band" id="accueil">
+ <div class="wrap">
+  <div>
+   <h1 data-k="accueil.titre">Bureau d'expertise et d'innovation pour les entreprises</h1>
+   <p class="lead" data-k="accueil.intro"></p>
+   <div class="acts">
+    <a class="btn main" href="#contact">Demander une étude</a>
+    <a class="btn ghost" href="#domaines">Nos domaines</a>
+   </div>
+   <div class="facts" id="chiffres"></div>
+  </div>
+  <svg viewBox="0 0 520 460" role="img" aria-label="Illustration : dossier d'étude technico-économique avec graphique de rentabilité">
+   <defs>
+    <linearGradient id="g1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1d2b66"/><stop offset="1" stop-color="#0b1433"/></linearGradient>
+    <linearGradient id="g2" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e4e9fb"/></linearGradient>
+    <linearGradient id="g3" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4fc1c6"/><stop offset="1" stop-color="#3b4fd8"/></linearGradient>
+   </defs>
+   <circle cx="300" cy="210" r="200" fill="url(#g1)"/>
+   <circle cx="300" cy="210" r="140" fill="none" stroke="#26346a" stroke-width="2" stroke-dasharray="4 8"/>
+   <!-- ville / usine au loin -->
+   <g fill="#1f2d68">
+    <rect x="70" y="250" width="44" height="120" rx="3"/><rect x="120" y="210" width="36" height="160" rx="3"/>
+    <path d="M400 370V270l30 18v-18l30 18v-18l30 18v82z"/><rect x="470" y="220" width="12" height="60"/>
+   </g>
+   <g fill="#2d3d84"><rect x="128" y="222" width="8" height="8"/><rect x="142" y="222" width="8" height="8"/><rect x="128" y="240" width="8" height="8"/><rect x="142" y="240" width="8" height="8"/><rect x="80" y="262" width="8" height="8"/><rect x="96" y="262" width="8" height="8"/></g>
+   <!-- ombre du dossier -->
+   <ellipse cx="270" cy="410" rx="190" ry="20" fill="#050b22"/>
+   <!-- dossier -->
+   <g transform="rotate(-5 260 250)">
+    <rect x="120" y="96" width="280" height="310" rx="14" fill="#c9d1f2"/>
+    <rect x="112" y="88" width="280" height="310" rx="14" fill="url(#g2)"/>
+    <rect x="112" y="88" width="280" height="56" rx="14" fill="#e8452c"/>
+    <rect x="112" y="128" width="280" height="16" fill="#e8452c"/>
+    <text x="134" y="124" fill="#fff" font-family="Red Hat Display, sans-serif" font-weight="800" font-size="20">Business plan</text>
+    <rect x="134" y="162" width="150" height="9" rx="4" fill="#b8c1e3"/>
+    <rect x="134" y="180" width="110" height="9" rx="4" fill="#d3d9f0"/>
+    <!-- graphique -->
+    <line x1="140" y1="350" x2="370" y2="350" stroke="#9aa5d4" stroke-width="2"/>
+    <g fill="url(#g3)">
+     <rect x="150" y="310" width="28" height="40" rx="4"/><rect x="192" y="290" width="28" height="60" rx="4"/>
+     <rect x="234" y="262" width="28" height="88" rx="4"/><rect x="276" y="240" width="28" height="110" rx="4"/>
+     <rect x="318" y="212" width="28" height="138" rx="4"/>
+    </g>
+    <path d="M150 300 L205 278 L248 250 L290 226 L340 196" fill="none" stroke="#e8452c" stroke-width="4" stroke-linecap="round"/>
+    <circle cx="340" cy="196" r="7" fill="#e8452c"/>
+    <text x="134" y="378" fill="#46506e" font-family="Red Hat Text, sans-serif" font-size="13">Rentabilité prévisionnelle</text>
+   </g>
+   <!-- loupe -->
+   <g transform="translate(372 72)">
+    <circle cx="48" cy="48" r="46" fill="#f7e463"/>
+    <circle cx="48" cy="48" r="30" fill="#0b1433" opacity=".15"/>
+    <circle cx="48" cy="48" r="28" fill="#fff" stroke="#0b1433" stroke-width="7"/>
+    <path d="M70 70l26 26" stroke="#0b1433" stroke-width="11" stroke-linecap="round"/>
+    <path d="M36 52l9 8 16-20" fill="none" stroke="#e8452c" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+   </g>
+   <!-- calculatrice -->
+   <g transform="translate(40 300) rotate(8)">
+    <rect width="86" height="116" rx="12" fill="#4fc1c6"/>
+    <rect x="12" y="12" width="62" height="26" rx="5" fill="#0b1433"/>
+    <text x="68" y="31" fill="#f7e463" font-family="Red Hat Display, sans-serif" font-weight="700" font-size="14" text-anchor="end">+18 %</text>
+    <g fill="#e6fbfb"><rect x="12" y="48" width="16" height="14" rx="3"/><rect x="35" y="48" width="16" height="14" rx="3"/><rect x="58" y="48" width="16" height="14" rx="3"/><rect x="12" y="70" width="16" height="14" rx="3"/><rect x="35" y="70" width="16" height="14" rx="3"/><rect x="12" y="92" width="16" height="14" rx="3"/><rect x="35" y="92" width="16" height="14" rx="3"/></g>
+    <rect x="58" y="70" width="16" height="36" rx="3" fill="#e8452c"/>
+   </g>
+  </svg>
+ </div>
+</section>
+
+<section class="band" id="cabinet">
+ <div class="wrap two">
+  <div>
+   <h2 data-k="cabinet.titre"></h2>
+   <p class="lead" data-k="cabinet.intro"></p>
+   <div id="paras"></div>
+   <h3 style="margin-top:28px">Nos experts, par spécialité</h3>
+   <ul class="chips" id="experts"></ul>
+  </div>
+  <div class="panel">
+   <h3>Fiche technique</h3>
+   <dl class="kv" id="fiche"></dl>
+  </div>
+ </div>
+</section>
+
+<section class="band" id="domaines">
+ <div class="wrap">
+  <h2>Domaines d'intervention</h2>
+  <p class="lead" data-k="domaines.intro"></p>
+  <div class="cols">
+   <article class="svc" style="--dot:var(--coral)">
+    <div class="hd"><span class="ic" style="background:#fde3de"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#e8452c" stroke-width="2.2" stroke-linecap="round"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg></span><h3>Études</h3></div>
+    <ul id="etudes"></ul>
+   </article>
+   <article class="svc" style="--dot:var(--teal)">
+    <div class="hd"><span class="ic" style="background:#dcf4f5"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#1f9aa0" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 9l10-5 10 5-10 5z"/><path d="M6 11v5c3 2 9 2 12 0v-5"/></svg></span><h3>Formation et accompagnement</h3></div>
+    <ul id="formation"></ul>
+   </article>
+  </div>
+ </div>
+</section>
+
+<section class="band" id="references">
+ <div class="wrap">
+  <div class="refhead">
+   <div>
+    <h2>Références</h2>
+    <p class="lead" data-k="references.intro"></p>
+   </div>
+   <div class="big">
+    <div><strong id="nref"></strong><span>projets présentés</span></div>
+    <div><strong id="nwil"></strong><span>wilayas</span></div>
+   </div>
+  </div>
+  <div class="filters" id="filters" role="group" aria-label="Filtrer par secteur"></div>
+  <div class="refs" id="refs"></div>
+  <div class="bars" id="bars" aria-label="Répartition des projets par secteur"></div>
+ </div>
+</section>
+
+<section class="band" id="gerant">
+ <div class="wrap two">
+  <div>
+   <div class="who">
+    <img id="photo" src="images/gerant.jpg" alt="">
+    <div><h2 style="margin:0 0 6px" data-k="gerant.nom"></h2><p data-k="gerant.fonction"></p></div>
+   </div>
+   <p class="lead" data-k="gerant.resume"></p>
+   <h3>Qualifications principales</h3>
+   <ul class="chips" id="quals"></ul>
+   <h3 style="margin-top:28px">Membre de</h3>
+   <ul class="chips" id="assoc"></ul>
+  </div>
+  <div>
+   <h3>Parcours</h3>
+   <ol class="tl" id="parcours"></ol>
+   <h3>Formation</h3>
+   <ol class="tl" id="diplomes"></ol>
+  </div>
+ </div>
+</section>
+
+<section class="band" id="contact">
+ <div class="wrap">
+  <h2 data-k="contact.titre"></h2>
+  <p class="lead" data-k="contact.intro"></p>
+  <div class="contact" style="margin-top:32px">
+   <form id="form" novalidate>
+    <input type="hidden" name="access_key" value="6ff914be-e09a-4ab5-aa7f-356e172f72de">
+    <input type="hidden" name="subject" value="Nouveau message depuis le site Bexie Consulting">
+    <input type="checkbox" name="botcheck" class="hp" tabindex="-1" autocomplete="off">
+    <div class="f"><label for="nom">Nom et prénom</label><input id="nom" name="name" autocomplete="name" required></div>
+    <div class="f"><label for="societe">Entreprise</label><input id="societe" name="entreprise" autocomplete="organization"></div>
+    <div class="f"><label for="email">E-mail</label><input id="email" name="email" type="email" autocomplete="email" required></div>
+    <div class="f"><label for="tel">Téléphone</label><input id="tel" name="telephone" type="tel" autocomplete="tel"></div>
+    <div class="f full"><label for="objet">Objet de la demande</label><select id="objet" name="objet"></select></div>
+    <div class="f full"><label for="message">Votre message</label><textarea id="message" name="message" required></textarea></div>
+    <div class="f full"><button class="btn main" type="submit" id="send">Envoyer le message</button></div>
+    <p id="status" role="status" aria-live="polite"></p>
+   </form>
+   <div class="addr">
+    <div id="adresses" style="display:contents"></div>
+    <div><h3>Mobile</h3><p><a id="mobile" href="#"></a></p></div>
+    <div><h3>E-mail</h3><p><a id="mail" href="#"></a></p></div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<footer class="band" style="padding-block:32px">
+ <div class="wrap">
+  <span><b>EURL Bexie Consulting</b>, bureau d'expertise et d'innovation pour les entreprises</span>
+  <span data-k="pied.mentions"></span>
+  <span>© <span id="year">2026</span></span>
+ </div>
+</footer>
+
+<script>
+{
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const li=a=>(a||[]).map(x=>`<li>${esc(x)}</li>`).join('');
+const tl=a=>(a||[]).map(o=>`<li><b>${esc(o.dates)}</b>${esc(o.titre)}<br><span>${esc(o.detail)}</span></li>`).join('');
+const get=(o,p)=>p.split('.').reduce((a,k)=>a?.[k],o);
+
+/* Secteurs des références (les clés correspondent au champ « secteur » de l'admin) */
+const S={agro:['Agriculture et agroalimentaire','#9fe0c0'],ind:['Industrie','#f7e463'],env:['Environnement et énergie','#4fc1c6'],org:['Organisation et services','#c7cdfb']};
+
+function render(C){
+ document.querySelectorAll('[data-k]').forEach(el=>{const v=get(C,el.dataset.k);if(v!=null)el.textContent=v;});
+ $('chiffres').innerHTML=(C.accueil.chiffres||[]).map(f=>`<div><strong>${esc(f.valeur)}</strong><span>${esc(f.libelle)}</span></div>`).join('');
+ $('paras').innerHTML=(C.cabinet.paragraphes||[]).map(p=>`<p>${esc(p)}</p>`).join('');
+ $('experts').innerHTML=li(C.cabinet.experts);
+ $('fiche').innerHTML=(C.cabinet.fiche||[]).map(f=>`<dt>${esc(f.libelle)}</dt><dd>${esc(f.valeur)}</dd>`).join('');
+ $('etudes').innerHTML=li(C.domaines.etudes);
+ $('formation').innerHTML=li(C.domaines.formation);
+
+ const R=(C.references.liste||[]).filter(r=>S[r.secteur]);
+ $('nref').textContent=R.length;
+ $('nwil').textContent=new Set(R.map(r=>r.wilaya).filter(w=>w&&w!=='Algérie')).size;
+ let cur='all';
+ const draw=()=>{
+  $('filters').innerHTML=[['all','Tous'],...Object.entries(S).map(([k,v])=>[k,v[0]])].map(([k,t])=>`<button type="button" data-f="${k}" aria-pressed="${k===cur}">${esc(t)}</button>`).join('');
+  $('refs').innerHTML=R.filter(r=>cur==='all'||r.secteur===cur).map(r=>`<article class="ref"><div class="top"><span class="place">${esc(r.wilaya)}</span><span>${esc(r.annee)}</span></div><p>${esc(r.description)}</p><span class="tag" style="background:${S[r.secteur][1]}">${esc(S[r.secteur][0])}</span></article>`).join('');
+ };
+ $('filters').onclick=e=>{const b=e.target.closest('button');if(b){cur=b.dataset.f;draw();}};
+ draw();
+ const n=k=>R.filter(r=>r.secteur===k).length, max=Math.max(1,...Object.keys(S).map(n));
+ $('bars').innerHTML=Object.entries(S).map(([k,[t,c]])=>`<div class="bar"><span>${esc(t)}</span><i style="width:${n(k)/max*100}%;background:${c}"></i><b>${n(k)}</b></div>`).join('');
+
+ const G=C.gerant;
+ if(G.photo)$('photo').src=G.photo.replace(/^\//,'');
+ $('photo').alt='Portrait de '+(G.nom||'');
+ $('quals').innerHTML=li(G.qualifications);
+ $('assoc').innerHTML=li(G.associations);
+ $('parcours').innerHTML=tl(G.parcours);
+ $('diplomes').innerHTML=tl(G.diplomes);
+
+ const K=C.contact;
+ $('objet').innerHTML=(K.objets||[]).map(o=>`<option>${esc(o)}</option>`).join('');
+ $('adresses').innerHTML=(K.adresses||[]).map(a=>`<div><h3>${esc(a.titre)}</h3><p>${esc(a.texte).replace(/\n/g,'<br>')}</p></div>`).join('');
+ $('mobile').textContent=K.mobile;$('mobile').href='tel:+213'+String(K.mobile||'').replace(/\D/g,'').replace(/^0/,'');
+ $('mail').textContent=K.email;$('mail').href='mailto:'+K.email;
+ window.__mail=K.email;
+}
+
+fetch('content/site.json',{cache:'no-cache'}).then(r=>r.json()).then(render).catch(()=>{document.querySelector('#accueil .lead').textContent='Le contenu n\'a pas pu être chargé. Rechargez la page.';});
+
+/* Menu mobile */
+$('menu').addEventListener('click',()=>{const o=$('nav').classList.toggle('open');$('menu').setAttribute('aria-expanded',o);});
+$('nav').addEventListener('click',e=>{if(e.target.tagName==='A'){$('nav').classList.remove('open');$('menu').setAttribute('aria-expanded','false');}});
+$('year').textContent=new Date().getFullYear();
+
+/* Formulaire : envoi vers la boîte mail via Web3Forms */
+const form=$('form'),st=$('status'),btn=$('send');
+const say=(t,c)=>{st.textContent=t;st.className=c||'';};
+const fail=()=>say('L\'envoi a échoué. Vous pouvez nous écrire à '+(window.__mail||'bexieconsulting@gmail.com')+'.','err');
+form.addEventListener('submit',async e=>{
+ e.preventDefault();
+ if(!form.checkValidity()){say('Merci de remplir votre nom, une adresse e-mail valide et votre message.','err');form.reportValidity();return;}
+ const data=Object.fromEntries(new FormData(form));
+ data.replyto=data.email;
+ btn.disabled=true;say('Envoi en cours…');
+ try{
+  const r=await fetch('https://api.web3forms.com/submit',{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify(data)});
+  const j=await r.json();
+  if(j.success){form.reset();say('Merci, votre message a bien été envoyé. Nous vous répondrons rapidement.','ok');}
+  else fail();
+ }catch(_){fail();}
+ btn.disabled=false;
+});
+}
+</script>
 </body>
 </html>
